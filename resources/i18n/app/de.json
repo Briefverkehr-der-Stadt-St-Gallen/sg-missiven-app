@@ -28,7 +28,6 @@
   "comment": "Kommentar",
   "condition": "Erhaltungszustand",
   "credits": "Erstellung der Faksimiles:",
-  "ddb": "Deutsche Digitale Bibliothek"
   "doctitle": "Briefverkehr der Stadt St. Gallen",
   "title-text-1": "Von der Bürgerrechtsvergabe im vormodernen Zürich bis zur Holzwirtschaft vor den Stadttoren und von der Fischerei in Zürcher Gewässern bis zum Gesundheitswesen von Winterthur: Die digitalen Zürcher Rechtsquellen bieten Zugänge zu einer Vielzahl von Themen sowie reiches Anschauungsmaterial für quellenkundliche Untersuchungen.",
   "editiontext": "Editionstext",
@@ -43,6 +42,7 @@
   "language": "Sprache",
   "links": {
     "bsg": "Bibliographie der Schweizergeschichte",
+    "ddb": "Deutsche Digitale Bibliothek",
     "deutsche-biographie": "Deutsche Biographie",
     "digitales wörterbuch der deutschen sprache": "Digitales Wörterbuch der deutschen Sprache",
     "encyclopaedia-britannica-online": "Encyclopedia Britannica",
